@@ -28,6 +28,13 @@ A **Turing-complete 4-layer polyglot bytecode compiler, optimizer, and register 
 - **Node.js:** 12-byte binary `.chrb` disassembler & inspector.
 - **CI:** Automated build and tests passing on GitHub Actions.
 
+- **Release:** [v1.0.0](https://github.com/aatif-hash/chronosvm-polyglot/releases/tag/v1.0.0)
+
+## 🌐 Open Source Contributions
+
+- **[esploro-group/regulus#159](https://github.com/esploro-group/regulus/pull/159)** *(Merged)* — Fixed `RegulusPlugin.__init__` to raise a clear `ValueError` (naming ignored arguments) when `client` is combined with `base_url`, `token`, or `timeout`, with unit tests.
+
+  
 ## 📊 GitHub Stats
 
 <div align="center">
