@@ -30,6 +30,13 @@ A **Turing-complete 4-layer polyglot bytecode compiler, optimizer, and register 
 
 - **Release:** [v1.0.0](https://github.com/aatif-hash/chronosvm-polyglot/releases/tag/v1.0.0)
 
+## ⚛️ Research Project
+
+### [Quantum Entanglement under Noise Channels (`quantum-entanglement-noise-analysis`)](https://github.com/aatif-hash/quantum-entanglement-noise-analysis)
+A **Qiskit** simulation study comparing Bell-state (`|Φ+⟩`) entanglement decay under **Amplitude Damping**, **Phase Damping**, and **Depolarizing Noise** using Wootters' concurrence (`p ∈ [0, 1]`).
+- **Key finding:** Phase Damping preserved entanglement longest (mean `0.500`), Amplitude Damping was intermediate (`0.342`), and Depolarizing Noise decayed fastest (`0.208`).
+- **Reproducibility:** Interactive [Google Colab notebook](https://github.com/aatif-hash/quantum-entanglement-noise-analysis/blob/main/notebooks/bell_state_noise_simulation.ipynb) with rendered plots *(manuscript kept private pending submission)*.
+
 ## 🌐 Open Source Contributions
 
 - **[esploro-group/regulus#159](https://github.com/esploro-group/regulus/pull/159)** *(Merged)* — Fixed `RegulusPlugin.__init__` to raise a clear `ValueError` (naming ignored arguments) when `client` is combined with `base_url`, `token`, or `timeout`, with unit tests.
