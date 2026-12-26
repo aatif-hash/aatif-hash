@@ -20,8 +20,6 @@
 - 🛡️ Interested in how software works under the hood—so I can both **build** reliable systems and **secure** them.
 
 ## 🚀 Flagship Project
-
-- **[CYBERNEXUS](https://github.com/aatif-hash/cybernexus)** (`v1.0.0`) — Modular Cybersecurity Intelligence & Cryptography Research Platform (FastAPI, Next.js 15 + TypeScript, Docker, AES-256-GCM, FIRST CVSS v3.1, NIST FIPS 203/204/205 specs, **26/26 tests passing**) · [Live Lab](https://aatif-hash.github.io/cybernexus/)
  
 ### [ChronosVM (`chronosvm-polyglot`)](https://github.com/aatif-hash/chronosvm-polyglot)
 A **Turing-complete 4-layer polyglot bytecode compiler, optimizer, and register virtual machine**:
@@ -30,6 +28,7 @@ A **Turing-complete 4-layer polyglot bytecode compiler, optimizer, and register 
 - **Python 3.11:** Pratt parser, SSA-IR optimizer (Constant Folding + DCE), and 2-pass jump-patching emitter.
 - **Node.js:** 12-byte binary `.chrb` disassembler & inspector.
 - **CI:** Automated build and tests passing on GitHub Actions.
+- **[CYBERNEXUS](https://github.com/aatif-hash/cybernexus)** (`v1.0.0`) — Modular Cybersecurity Intelligence & Cryptography Research Platform (FastAPI, Next.js 15 + TypeScript, Docker, AES-256-GCM, FIRST CVSS v3.1, NIST FIPS 203/204/205 specs, **26/26 tests passing**) · [Live Lab](https://aatif-hash.github.io/cybernexus/)
 
 - **Release:** [v1.0.0](https://github.com/aatif-hash/chronosvm-polyglot/releases/tag/v1.0.0) · **Live Playground:** [chronosvm-lab.html](https://aatif-hash.github.io/chronosvm-lab.html)
 
