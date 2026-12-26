@@ -21,6 +21,8 @@
 
 ## 🚀 Flagship Project
 
+- **[CYBERNEXUS](https://github.com/aatif-hash/cybernexus)** (`v1.0.0`) — Modular Cybersecurity Intelligence & Cryptography Research Platform (FastAPI, Next.js 15 + TypeScript, Docker, AES-256-GCM, FIRST CVSS v3.1, NIST FIPS 203/204/205 specs, **26/26 tests passing**) · [Live Lab](https://aatif-hash.github.io/cybernexus/)
+ 
 ### [ChronosVM (`chronosvm-polyglot`)](https://github.com/aatif-hash/chronosvm-polyglot)
 A **Turing-complete 4-layer polyglot bytecode compiler, optimizer, and register virtual machine**:
 - **C11:** 64-byte cache-line aligned memory arena with generation-tagged fat handles (helps prevent use-after-free & ABA bugs).
